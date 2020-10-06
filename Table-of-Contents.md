@@ -4,7 +4,7 @@ Artificial Intelligence##
 [Patrick's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Patrick's-Page)## 
 
 [Nha's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Nha's-Page)## 
-The future of AI
+The Future of AI
 
 [Sharon's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Sharon's-Page)## 
 The Benefits of AI
