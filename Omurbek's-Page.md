@@ -1,1 +1,0 @@
-Omurbek's Page
