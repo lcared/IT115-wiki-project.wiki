@@ -1,14 +1,22 @@
 Table of Contents# 
 Artificial Intelligence## 
 
-[Patrick's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Patrick's-Page)## 
+[Purva's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Purva's-Page)##  
+What is AI?
 
-[Nha's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Nha's-Page)## 
-The Future of AI
+[Omurbek's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Omurbek's-Page)## 
+Why does AI matter? 
 
 [Sharon's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Sharon's-Page)## 
 The Benefits of AI
 
-[Omurbek's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Omurbek's-Page)##  
+[Patrick's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Patrick's-Page)## 
+AI Ethics
 
-[Purva's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Purva's-Page)##  
+[Nha's-Page](https://github.com/lcared/IT115-wiki-project/wiki/Nha's-Page)## 
+The Future of AI
+
+
+
+
+
