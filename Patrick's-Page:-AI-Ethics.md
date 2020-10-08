@@ -2,6 +2,6 @@ Patrick's Page#
 
 AI Ethics## 
 
-# The Ethics of AI
+# The Ethics of Artificial Intelligence
 
 
