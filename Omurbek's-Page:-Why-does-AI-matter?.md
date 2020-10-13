@@ -13,4 +13,5 @@ The big reason: for the same reason we explore space… because that’s where t
 Works cited
 
 AI Today Podcast #001: Why Does AI Matter?, https://www.cognilytica.com/2017/09/06/ai-today-podcast-001-why-does-ai-matter/
+
 What is Artificial Intelligence and Why it Matters, Dr Andrea Olguin, November 20, 2019, https://intellegens.ai/what-is-artificial-intelligence-and-why-it-matters/
