@@ -6,5 +6,9 @@
 
   Training AI would require datas to be labeled by humans so the AI can know which pieces it represents, which would take a lot of time and it slows down the process of creating AI. The next step is to make an AI that is able to understand unlabeled data. An unlabeled data would be, for example,  if we looked at a cup on the table, we would recognize it as a cup without the word “cup” on it.  The future goal is for AI to train by itself without human intervention.
 
+Source
+
+[The new AI innovation equation](https://www.ibm.com/watson/advantage-reports/future-of-artificial-intelligence/ai-innovation-equation.html#section1)
+
 Link to home [page.](https://github.com/lcared/IT115-wiki-project/wiki/Home:-Artificial-Intelligence)
 
