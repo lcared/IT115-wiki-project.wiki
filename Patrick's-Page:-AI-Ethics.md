@@ -18,7 +18,7 @@ AI Ethics##
 
 ##### -Artificial stupidity. How can we guard against mistakes?
 
-##### - Racist robots. How do we eliminate AI bias?
+##### - Racist robots. How do we eliminate AI bias? [AI Bias ](https://www.wired.com/story/ai-biased-how-scientists-trying-fix/)
 
 ##### -Security. How do we keep AI safe from adversaries?
 
