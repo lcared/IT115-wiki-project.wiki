@@ -14,7 +14,7 @@ AI is continuously evolving to benefit many different industries. Machines are w
 
 
 Work cited:
-https://builtin.com/artificial-intelligence
-https://www.brookings.edu/research/what-is-artificial-intelligence/
-https://en.wikipedia.org/wiki/AlphaGo
-https://en.wikipedia.org/wiki/AlphaZero
+* https://builtin.com/artificial-intelligence
+* https://www.brookings.edu/research/what-is-artificial-intelligence/
+* https://en.wikipedia.org/wiki/AlphaGo
+* https://en.wikipedia.org/wiki/AlphaZero
