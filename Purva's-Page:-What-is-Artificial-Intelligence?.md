@@ -13,3 +13,8 @@ Advanced computers such as the IBM Watson already have beaten humans at chess an
 AI is continuously evolving to benefit many different industries. Machines are wired using a cross-disciplinary approach based in mathematics, computer science, linguistics, psychology, and more.
 
 
+Work cited:
+https://builtin.com/artificial-intelligence
+https://www.brookings.edu/research/what-is-artificial-intelligence/
+https://en.wikipedia.org/wiki/AlphaGo
+https://en.wikipedia.org/wiki/AlphaZero
