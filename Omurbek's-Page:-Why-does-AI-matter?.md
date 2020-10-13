@@ -1,6 +1,6 @@
   Artificial Intelligence is a branch of computer science which enables computer systems to learn and perform tasks normally associated with human intellect, such as speech recognition, decision-making, and visual perception. Companies that adopt the “data-driven” mentality are growing at an average of more than 30% annually and are on track to earn $1.8 trillion by 2021 (Forrester Report, 2018). Most industries work with vasts amounts of data and are on their way to incorporating machine learning technology in order to work more efficiently and gain an advantage over their competitors. Some of the industries that are using such methods include Financial Services, Health Care, Retail, Oil and Gas, and Transportation, to name a few. 
 
-  Why AI matters? 
+  Why does AI matters? 
 * It improves the ability for businesses to serve their customers in reliable and efficient ways
 * AI can help people and organizations make better decisions and fewer mistakes
 * AI removes repetitive, boring, but necessary tasks from people’s daily lives. AI can work tirelessly on a single task without losing focus or drive.
