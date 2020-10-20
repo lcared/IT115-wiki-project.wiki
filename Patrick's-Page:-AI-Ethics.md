@@ -31,7 +31,7 @@ AI Ethics##
 
 
 
- ##### Works Cited
+ ##### Works Cited:
 
  ##### "Ethics of artificial intelligence." Wikipedia, 08 October 2020, https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence
   
