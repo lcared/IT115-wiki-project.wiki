@@ -10,23 +10,23 @@ AI Ethics##
 
 ### Some common questions about ethical issues with AI: 
 
-##### -"Inequality. How do we distribute the wealth created by machines?"
+##### - "Inequality. How do we distribute the wealth created by machines?"
 
-##### -"Unemployment. What happens after the end of jobs?"
+##### - "Unemployment. What happens after the end of jobs?"
 
-##### -"Humanity. How do machines affect our behaviour and interaction?"
+##### - "Humanity. How do machines affect our behaviour and interaction?"
 
-##### -"Artificial stupidity. How can we guard against mistakes?"
+##### - "Artificial stupidity. How can we guard against mistakes?"
 
-##### -"Racist robots. How do we eliminate AI bias?" [AI Bias ](https://www.wired.com/story/ai-biased-how-scientists-trying-fix/)
+##### - "Racist robots. How do we eliminate AI bias?" [AI Bias ](https://www.wired.com/story/ai-biased-how-scientists-trying-fix/)
 
-##### -"Security. How do we keep AI safe from adversaries?"
+##### - "Security. How do we keep AI safe from adversaries?"
 
-##### -"Evil genies. How do we protect against unintended consequences?"
+##### - "Evil genies. How do we protect against unintended consequences?"
 
-##### -"Singularity. How do we stay in control of a complex intelligent system?"
+##### - "Singularity. How do we stay in control of a complex intelligent system?"
 
-##### -"Robot rights. How do we define the humane treatment of AI?"
+##### - "Robot rights. How do we define the humane treatment of AI?"
 
 
 
