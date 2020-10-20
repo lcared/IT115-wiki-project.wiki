@@ -16,7 +16,7 @@
 * Ride Sharing apps
 * Commercial Airline Flights
 
-Works Cited## 
+### Works Cited
 
 “Artificial Intelligence.” Wikipedia, Wikimedia Foundation, 5 Oct. 2020, en.wikipedia.org/wiki/Artificial_intelligence.
 
